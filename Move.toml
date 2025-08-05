@@ -1,0 +1,15 @@
+[package]
+name = "charity_donation_project"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="14bc2abf3b020d1e4a82a077b737d202e9281a59ccfdedb590febf558a2ef26a"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
